@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagath Chandran - Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #f1f5f9;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 3rem 1rem;
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        header img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            border: 4px solid #ffcc00;
+            margin-bottom: 1rem;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 0.3rem;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #e2e8f0;
+        }
+        nav {
+            background: #1e293b;
+            text-align: center;
+            padding: 0.8rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: #facc15;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+        nav a:hover {
+            color: #fff;
+        }
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 2rem 1rem;
+        }
+        section h2 {
+            color: #facc15;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #facc15;
+            display: inline-block;
+            padding-bottom: 0.2rem;
+        }
+        .intro {
+            text-align: center;
+            font-size: 1.1rem;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+        ul {
+            list-style: none;
+        }
+        li {
+            margin: 0.5rem 0;
+        }
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .skill {
+            background: #1e293b;
+            padding: 1rem;
+            text-align: center;
+            border-radius: 8px;
+            transition: transform 0.3s ease;
+        }
+        .skill:hover {
+            transform: scale(1.05);
+        }
+        .resume-btn {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.8rem 1.5rem;
+            background: #facc15;
+            color: #000;
+            font-weight: bold;
+            border-radius: 5px;
+            text-decoration: none;
+            transition: background 0.3s ease;
+        }
+        .resume-btn:hover {
+            background: #ffdd33;
+        }
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background: #1e293b;
+            margin-top: 2rem;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/140" alt="Profile Picture">
+        <h1>Jagath Chandran</h1>
+        <p>BCA 3rd Year | Aspiring Full Stack Developer</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p class="intro">
+            Hi! I'm Jagath Chandran, a passionate BCA student from Kristu Jayanti University, Bangalore.
+            I love building creative, efficient, and user-friendly solutions. Currently exploring
+            Full Stack Development, Cloud Computing, and AI-powered applications.
+        </p>
+        <a href="resume.pdf" class="resume-btn" download>📄 Download Resume</a>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <ul>
+            <li><b>BCA</b> — Kristu Jayanti University (3rd Year, 5th Sem) | CGPA: 7+</li>
+            <li>CBSE 12th — 89%</li>
+            <li>CBSE 10th — 84%</li>
+        </ul>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">Git & GitHub</div>
+            <div class="skill">Salesforce Admin</div>
+            <div class="skill">Cloud Basics</div>
+            <div class="skill">Problem Solving</div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <ul>
+            <li>Personal Portfolio Website — HTML, CSS</li>
+            <li>Salesforce Admin Configuration — Internship at Mainflow</li>
+            <li>Responsive E-commerce Layout — HTML, CSS, JS</li>
+        </ul>
+    </section>
+
+    <section id="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Digital Engineering — NASSCOM</li>
+            <li>Salesforce Administrator — NASSCOM</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <ul>
+            <li>Email: <a href="mailto:jagath@example.com">jagath@example.com</a></li>
+            <li>LinkedIn: <a href="#">linkedin.com/in/jagathchandran</a></li>
+            <li>GitHub: <a href="#">github.com/jagathchandran</a></li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Jagath Chandran. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
